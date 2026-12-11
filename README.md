@@ -1,5 +1,7 @@
 # Defect Phase Diagram
 
+> **This repository is archived.** The defect phase diagram code is now maintained as part of [AuToDPD](https://github.com/prince-mathews/AuToDPD), as the subpackage `autodpd.dpd` (`from autodpd.dpd import DefectPhaseDiagram`). This repository stays read-only for reference.
+
 A Python tool for constructing and visualising **defect phase diagrams (DPDs)** for binary alloy systems, for analysing the thermodynamic stability of defect phases across a range of solute chemical potentials.
 
 ---
